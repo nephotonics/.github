@@ -16,7 +16,7 @@ We work across the stack — chip design, module integration, calibration and po
 
 好用的传感器，一半在硬件，一半在接入。这里用来整理公开的接入资料，减少集成方的重复摸索。
 
-- [datasheets](https://github.com/nephotonics/datasheets) — 已发布型号的公开规格摘要
+- [datasheets](https://github.com/nephotonics/datasheets) — 已发布型号的官方数据手册（PDF）与规格摘要
 
 内容持续更新。想了解什么，欢迎开 Issue 告诉我们。
 
